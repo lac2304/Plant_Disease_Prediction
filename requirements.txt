@@ -1,0 +1,10 @@
+# Core AI dependencies
+fastapi==0.115.0
+uvicorn==0.30.0
+python-multipart==0.0.9
+pillow>=10.0.0
+numpy>=1.26.0
+tensorflow>=2.15.0,<2.22.0
+keras==3.10.0
+h5py>=3.10.0
+pydantic>=2.0.0

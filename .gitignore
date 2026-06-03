@@ -1,0 +1,79 @@
+# Bài tập nhỏ và báo cáo
+BT Nhỏ/
+
+# Datasets (quá lớn)
+Datasets/
+
+# Model files (quá lớn)
+app/models/*.h5
+app/models/*.keras
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+training_log.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Byte-compiled / optimized / DLL files
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Documentation
+docs/_build/
+
+# README
+README.md
+
+# Report files
+Báo cáo CCNLTHĐ_Nhóm 26 (7).docx
+Dàn ý ccnlthd.docx
+Lưu ý.docx
